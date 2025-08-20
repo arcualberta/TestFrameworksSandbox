@@ -39,3 +39,7 @@
 
 # debug information files
 *.dwo
+# Ignore Visual Studio files
+.vs/
+bin/
+obj/
